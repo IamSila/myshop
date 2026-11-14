@@ -1,0 +1,4 @@
+# These must remain uncommitted by me.
+
+.venv
+.env
